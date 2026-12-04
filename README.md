@@ -12,14 +12,13 @@
 
 ## Download
 
-[![Download Trainer](https://img.shields.io/badge/DOWNLOAD-TRAINER-2ea44f?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/Ardit2002/SF30-Collection-Trainer/releases/download/v1.0-beta/SF30-Trainer-Setup.exe)
+### [⬇ Download SF30 Collection Trainer v1.0 Beta](https://github.com/Ardit2002/SF30-Collection-Trainer/releases/download/v1.0-beta/SF30-Trainer-Setup.exe)
 
-**Version 1.0 Beta | Windows x64 | Free**
+**Windows x64 | Free | 63.3 MB**
+
+**VirusTotal:** 0/64 detections (December 4, 2026)
 
 [Release Notes](https://github.com/Ardit2002/SF30-Collection-Trainer/releases/tag/v1.0-beta) • [VirusTotal Report](https://www.virustotal.com/gui/file/1ebbb278d68d67c04169a24e5a8c0ea61165fe775fd1ef2f68cffd0c9cb0568c) • [Report a Bug](https://github.com/Ardit2002/SF30-Collection-Trainer/issues) • [Community](https://github.com/Ardit2002/SF30-Collection-Trainer/discussions)
-
-![VirusTotal](https://img.shields.io/badge/VirusTotal-0%2F64_Detections-brightgreen)
-![Downloads](https://img.shields.io/github/downloads/Ardit2002/SF30-Collection-Trainer/total?label=Downloads&color=blue)
 
 ---
 
