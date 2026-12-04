@@ -10,6 +10,19 @@
 
 ---
 
+## Download
+
+[![Download Trainer](https://img.shields.io/badge/DOWNLOAD-TRAINER-2ea44f?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/Ardit2002/SF30-Collection-Trainer/releases/download/v1.0-beta/SF30-Trainer-Setup.exe)
+
+**Version 1.0 Beta | Windows x64 | Free**
+
+[Release Notes](https://github.com/Ardit2002/SF30-Collection-Trainer/releases/tag/v1.0-beta) • [VirusTotal Report](https://www.virustotal.com/gui/file/1ebbb278d68d67c04169a24e5a8c0ea61165fe775fd1ef2f68cffd0c9cb0568c) • [Report a Bug](https://github.com/Ardit2002/SF30-Collection-Trainer/issues) • [Community](https://github.com/Ardit2002/SF30-Collection-Trainer/discussions)
+
+![VirusTotal](https://img.shields.io/badge/VirusTotal-0%2F64_Detections-brightgreen)
+![Downloads](https://img.shields.io/github/downloads/Ardit2002/SF30-Collection-Trainer/total?label=Downloads&color=blue)
+
+---
+
 ## Overview
 
 SF30 Collection Trainer is an unofficial standalone application designed to enhance the offline arcade experience of Street Fighter 30th Anniversary Collection.
@@ -22,22 +35,9 @@ Featuring dedicated profiles for all 12 arcade titles, customizable gameplay opt
 - Customizable in-game HUD
 - Multiple themes and display modes
 - No Cheat Engine required
+- Free for personal use
 
 ![Fight Dashboard](screenshots/dashboard.png)
-
----
-
-## Download
-
-[![Download](https://img.shields.io/badge/Download-SF30_Collection_Trainer-blue?style=for-the-badge&logo=github)](https://github.com/Ardit2002/SF30-Collection-Trainer/releases)
-
-Download `SF30-Trainer-Setup.exe` from the official Releases page.
-
-**Current version:** 1.0 Beta
-
-**Platform:** Windows x64
-
-**Price:** Free
 
 ---
 
@@ -208,20 +208,20 @@ Built-in diagnostic tools help troubleshoot game detection, trainer connectivity
 | Runtime | .NET runtime included |
 | Cheat Engine | Not required |
 | Internet connection | Not required for trainer gameplay |
+| Price | Free |
 
 ---
 
 ## Installation
 
-1. Visit the official [Releases](https://github.com/Ardit2002/SF30-Collection-Trainer/releases) page.
-2. Download `SF30-Trainer-Setup.exe`.
-3. Run the installer and follow the installation instructions.
-4. Launch SF30 Collection Trainer.
-5. Launch Street Fighter 30th Anniversary Collection.
-6. Enter offline Arcade mode.
-7. Select the corresponding game from the trainer's Game Library.
-8. Enable the trainer using the checkbox at the bottom of the application.
-9. Activate your desired gameplay features.
+1. Download the official [SF30-Trainer-Setup.exe](https://github.com/Ardit2002/SF30-Collection-Trainer/releases/download/v1.0-beta/SF30-Trainer-Setup.exe).
+2. Run the installer and follow the installation instructions.
+3. Launch SF30 Collection Trainer.
+4. Launch Street Fighter 30th Anniversary Collection.
+5. Enter offline Arcade mode.
+6. Select the corresponding game from the trainer's Game Library.
+7. Enable the trainer using the checkbox at the bottom of the application.
+8. Activate your desired gameplay features.
 
 ---
 
@@ -229,13 +229,41 @@ Built-in diagnostic tools help troubleshoot game detection, trainer connectivity
 
 SF30 Collection Trainer interacts with the game's memory to provide its gameplay features.
 
-The application is currently unsigned. Windows SmartScreen or antivirus software may display warnings.
+The official v1.0 Beta installer has been scanned using VirusTotal.
 
-Always download the trainer from this official GitHub repository.
+| Verification | Result |
+|---|---|
+| VirusTotal detections | 0/64 |
+| Scan date | December 4, 2026 |
+| Code signing | Unsigned |
+| File integrity verification | SHA-256 |
 
-SHA-256 checksums will be provided with published releases to allow users to verify download integrity.
+[View the full VirusTotal report](https://www.virustotal.com/gui/file/1ebbb278d68d67c04169a24e5a8c0ea61165fe775fd1ef2f68cffd0c9cb0568c)
 
-Do not download unofficial, modified or repackaged copies of the trainer.
+### SHA-256 Checksum
+
+Official v1.0 Beta installer:
+
+`1ebbb278d68d67c04169a24e5a8c0ea61165fe775fd1ef2f68cffd0c9cb0568c`
+
+A separate checksum file is available on the official Releases page.
+
+To verify the installer using Windows PowerShell, open PowerShell in the folder containing the downloaded installer and run:
+
+```powershell
+Get-FileHash .\SF30-Trainer-Setup.exe -Algorithm SHA256
+```
+
+Compare the displayed hash with the official checksum above.
+
+### Important Security Information
+
+- Always download the trainer from this official GitHub repository.
+- The application is currently unsigned.
+- Windows SmartScreen or antivirus software may display warnings.
+- A clean antivirus scan does not guarantee software safety.
+- Independent security analysis and feedback are welcome.
+- Do not download unofficial, modified or repackaged copies of the trainer.
 
 ---
 
@@ -267,6 +295,14 @@ Yes. Dedicated game profiles are included for all 12 titles. Individual gameplay
 
 The trainer is intended exclusively for offline gameplay. Online multiplayer and competitive use are prohibited.
 
+### Is the trainer safe?
+
+The official v1.0 Beta installer received 0/64 detections on VirusTotal on December 4, 2026.
+
+However, no antivirus scan can guarantee that software is completely safe. Users are encouraged to verify the installer checksum and review the published security report.
+
+Independent security feedback is welcome through GitHub Discussions.
+
 ### Can I redistribute the trainer?
 
 No. Unauthorized redistribution, reuploading, modification, rebranding and commercial distribution are prohibited under the project's freeware license, subject to applicable law.
@@ -275,15 +311,40 @@ You are welcome to share the official GitHub repository or release links.
 
 ### Is the source code available?
 
-No. SF30 Collection Trainer is distributed as proprietary freeware. Its source code is not publicly available.
+No. SF30 Collection Trainer is distributed as proprietary freeware. Its original application source code is not publicly available.
+
+The automatically generated source code archives on GitHub contain the public repository documentation and screenshots, not the trainer's original source code.
 
 ---
 
-## Bug Reports and Suggestions
+## Community and Feedback
 
-The trainer is currently in beta. Feedback, suggestions and bug reports are welcome.
+Join the official [GitHub Discussions](https://github.com/Ardit2002/SF30-Collection-Trainer/discussions) community.
 
-Please report issues through the official [GitHub Issues](https://github.com/Ardit2002/SF30-Collection-Trainer/issues) page.
+| Category | Purpose |
+|---|---|
+| Announcements | Official releases and updates |
+| General | General trainer discussions |
+| User Feedback | Reviews and testing experiences |
+| Security & Verification | Independent security analysis and antivirus feedback |
+| Ideas | Suggestions for new features |
+| Q&A | Questions and assistance |
+| Polls | Community voting |
+| Show and tell | Gameplay screenshots and demonstrations |
+
+If you have tested the trainer, feel free to share your experience, including which games and gameplay features you have tried.
+
+Constructive feedback, independent testing and suggestions are always welcome.
+
+[Join the Community](https://github.com/Ardit2002/SF30-Collection-Trainer/discussions)
+
+---
+
+## Bug Reports
+
+Encountered a bug or compatibility problem?
+
+Please report it through the official [GitHub Issues](https://github.com/Ardit2002/SF30-Collection-Trainer/issues) page.
 
 When reporting a problem, please include:
 
@@ -296,6 +357,8 @@ When reporting a problem, please include:
 - Screenshots or diagnostic information, if available
 
 Please remove any personal information from diagnostic reports before sharing them publicly.
+
+[Report a Bug](https://github.com/Ardit2002/SF30-Collection-Trainer/issues/new)
 
 ---
 
@@ -331,7 +394,14 @@ The trainer is provided without warranties, subject to applicable law and the te
 
 If you enjoy using SF30 Collection Trainer, consider giving this repository a star.
 
-Community feedback and suggestions help improve future releases.
+You can support the project by:
+
+- Starring the repository
+- Sharing the official download link
+- Providing constructive feedback
+- Reporting bugs
+- Suggesting improvements
+- Sharing your gameplay experiences
 
 [![GitHub Stars](https://img.shields.io/github/stars/Ardit2002/SF30-Collection-Trainer?style=social)](https://github.com/Ardit2002/SF30-Collection-Trainer/stargazers)
 
